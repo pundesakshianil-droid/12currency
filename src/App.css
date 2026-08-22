@@ -1,0 +1,48 @@
+.box {
+  width: 100%;
+  max-width: 550px;
+  min-height: 400px;
+ margin: 80px auto;
+  background: rgb(241, 146, 146);
+  padding: 35px;
+ 
+
+  border-radius: 20px;
+text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+.title {
+  text-align: center;
+  color: #5a4fcf;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+.input {
+  width: 50%;
+  height: 30px;
+  margin-bottom: 25px;
+  align-items: center;
+}
+.button {
+  padding: 13px 20px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #667eea;
+  color: white;
+
+  font-size: 15px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #5142c5;
+  transform: translateY(-2px);
+}
+
+
